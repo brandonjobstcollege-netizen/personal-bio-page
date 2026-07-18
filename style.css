@@ -51,6 +51,24 @@ a:hover {
     text-decoration: underline;
 }
 
+button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.hidden {
+    display: none;
+}
+
 .hobbies {
     display: flex;
     flex-wrap: wrap;
